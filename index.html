@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ayeni Testimony — full-stack developer focused on dependable backend systems, API design, and application security.">
+  <meta name="theme-color" content="#101827">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; upgrade-insecure-requests">
+  <meta property="og:title" content="Ayeni Testimony — Software Engineer">
+  <meta property="og:description" content="Full-stack development, secure backend systems and API engineering.">
+  <meta property="og:type" content="website">
+  <title>Ayeni Testimony | Full-Stack Developer</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="canonical" href="https://ayeni-developer-portfolio.onrender.com/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Ayeni Testimony home"><span class="brand-mark">AT</span><span>AYENI TESTIMONY</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#approach">Approach</a>
+        <a class="nav-cta" href="mailto:ayenitestimony20@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> SOFTWARE ENGINEERING PORTFOLIO</p>
+        <h1>Building useful software.<br><span>Making the backend dependable.</span></h1>
+        <p class="hero-lede">I'm Ayeni Testimony, a full-stack developer focused on backend systems, API engineering and application security. I build practical web applications and pay close attention to data integrity, access control, testing and maintainability.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="https://github.com/ayenitestimony20-debug" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="availability">Open to junior full-stack, backend and application-security opportunities.</p>
+      </div>
+      <aside class="hero-panel" aria-label="Engineering focus">
+        <p class="panel-kicker">ENGINEERING FOCUS</p>
+        <div class="focus-item"><span class="focus-number">01</span><div><strong>Backend systems</strong><small>APIs · transactions · data integrity</small></div></div>
+        <div class="focus-item"><span class="focus-number">02</span><div><strong>Application security</strong><small>Identity · authorization · secure delivery</small></div></div>
+        <div class="focus-item"><span class="focus-number">03</span><div><strong>Product delivery</strong><small>Interfaces · testing · deployment</small></div></div>
+        <div class="panel-foot"><span class="status-dot"></span> Evidence-led project work</div>
+      </aside>
+    </section>
+
+    <section class="ticker" aria-label="Technologies">
+      <div class="container ticker-inner"><span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>React</span><i></i><span>Node.js</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>PostgreSQL</span><i></i><span>Docker</span><i></i><span>GitHub Actions</span></div>
+    </section>
+
+    <section class="section container" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED ENGINEERING WORK</p><h2>Projects with a purpose.</h2></div>
+        <p class="section-intro">Each project is presented with its real implementation scope and the verification available today. A source package, a passing local test and a live deployment are different kinds of evidence.</p>
+      </div>
+
+      <article class="project project-featured">
+        <div class="project-aside"><span class="project-index">01 / API PLATFORM</span><span class="project-state state-live">PUBLIC SOURCE · HOSTED CI</span><div class="project-symbol symbol-webhook"><span>↗</span><span>↘</span><span>↗</span></div><div class="project-stack"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div></div>
+        <div class="project-content"><h3>Webhook Delivery Console</h3><p class="project-summary">A webhook delivery service designed around reliable event ingestion, asynchronous delivery and controlled retries.</p><ul class="feature-list"><li>Idempotent event ingestion and a PostgreSQL transactional outbox.</li><li>Asynchronous workers, bounded retry policies and delivery-attempt history.</li><li>Scoped API keys, AES-256-GCM destination-secret encryption and HMAC-SHA256 signatures.</li><li>SSRF-aware destination checks with DNS pinning and redirect blocking.</li></ul><div class="evidence-row"><span class="evidence-label">VERIFICATION</span><span>Hosted CI, PostgreSQL/Redis integration, Docker build, CodeQL, dependency audit and Gitleaks checks passed on recorded runs.</span></div><div class="project-links"><a href="https://github.com/ayenitestimony20-debug/webhook-delivery-console" target="_blank" rel="noopener noreferrer">Source repository ↗</a><a href="https://github.com/ayenitestimony20-debug/webhook-delivery-console/actions" target="_blank" rel="noopener noreferrer">Workflow evidence ↗</a><a href="https://github.com/ayenitestimony20-debug/webhook-delivery-console/blob/main/docs/THREAT_MODEL.md" target="_blank" rel="noopener noreferrer">Threat model ↗</a></div><p class="boundary">Boundary: not externally deployed, load-tested or independently penetration-tested. Passing automated checks is not proof that the system is vulnerability-free.</p></div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="card-top"><span class="project-index">02 / INVENTORY SYSTEM</span><span class="project-state state-build">BUILD VERIFICATION PENDING</span></div>
+          <h3>Northstar Ops</h3>
+          <p>A multi-warehouse inventory platform with reservations, stock adjustments, warehouse transfers and an append-only movement ledger.</p>
+          <div class="mini-tags"><span>NestJS</span><span>React</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span></div>
+          <ul class="compact-list"><li>Four-decimal stock arithmetic and database balance constraints.</li><li>Idempotent transactional stock movements and reservation lifecycle.</li><li>Transit-location accounting for inter-warehouse transfers.</li></ul>
+          <div class="card-evidence"><strong>Current evidence</strong><span>Source package prepared; full lockfile install, Prisma, type-check, PostgreSQL integration and Docker gates are pending.</span></div>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-" target="_blank" rel="noopener noreferrer">Project repository ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="project-index">03 / OPERATIONS API</span><span class="project-state state-local">LOCAL TESTS · PG PENDING</span></div>
+          <h3>Field Service Operations</h3>
+          <p>A service workflow API and browser console for work orders, technician dispatch, checklists, parts usage and customer sign-off.</p>
+          <div class="mini-tags"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>JavaScript</span></div>
+          <ul class="compact-list"><li>Role-based access and technician-level object scoping.</li><li>Conflict-aware dispatch and optimistic work-order versions.</li><li>Argon2id, JWT and audit events; directory privacy regression fixes.</li></ul>
+          <div class="card-evidence"><strong>Current evidence</strong><span>18 local tests pass. One PostgreSQL concurrent-dispatch test is intentionally skipped locally and awaits hosted CI.</span></div>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/Field-service-operations-" target="_blank" rel="noopener noreferrer">Project repository ↗</a>
+        </article>
+      </div>
+
+      <article class="project-live">
+        <div><span class="project-index">LIVE PRODUCT WORK</span><h3>Cimet Juku — Education & Exam Platform</h3><p>Education website and examination workflows covering student administration, exam access, curated bi-weekly assessments and results operations. Internal administration source is private and is not presented as public code.</p></div>
+        <div class="live-links"><a href="https://cimetjuku.org/" target="_blank" rel="noopener noreferrer">Live website ↗</a><a href="https://cimetjuku.org/exams" target="_blank" rel="noopener noreferrer">Exams & tests ↗</a></div>
+      </article>
+    </section>
+
+    <section class="section section-muted" id="capabilities">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">SKILLS SHOWN IN CODE</p><h2>What the work demonstrates.</h2></div><p class="section-intro">These are engineering areas connected to the projects above—not an unrestricted list of tools or a claim of professional experience in every discipline.</p></div>
+        <div class="capability-grid">
+          <article class="capability"><span class="cap-icon">01</span><h3>Full-stack development</h3><p>Responsive interfaces, React, JavaScript, TypeScript, browser workflows, REST APIs and backend integration.</p><small>PROJECTS 01 · 02 · 03</small></article>
+          <article class="capability"><span class="cap-icon">02</span><h3>Backend & data</h3><p>Node.js, Express, NestJS, FastAPI, SQL, PostgreSQL, migrations, transactions and database constraints.</p><small>PROJECTS 01 · 02 · 03</small></article>
+          <article class="capability"><span class="cap-icon">03</span><h3>Application security</h3><p>Authentication, role and object-level authorization, Argon2id, JWT, encrypted secrets, HMAC signatures and SSRF-aware outbound requests.</p><small>PROJECTS 01 · 02 · 03 — VERIFICATION DEPTH VARIES</small></article>
+          <article class="capability"><span class="cap-icon">04</span><h3>Testing & delivery</h3><p>Unit and integration tests, security regression tests, GitHub Actions, Docker and release verification.</p><small>HOSTED CI FOR PROJECT 01 · LOCAL/CI GATES FOR OTHERS</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="approach">
+      <div class="section-heading"><div><p class="eyebrow">HOW I WORK</p><h2>Build it. Verify it. Explain it.</h2></div><p class="section-intro">I aim to make engineering decisions visible: what the system does, why a control exists, how it was tested and what remains uncertain.</p></div>
+      <div class="principles">
+        <div><span>01</span><p><strong>Start with correctness.</strong> Protect data integrity, state transitions and authorization boundaries before polishing the interface.</p></div>
+        <div><span>02</span><p><strong>Test the failure paths.</strong> Check invalid inputs, forbidden actions, retries, conflicts and stale writes—not only happy paths.</p></div>
+        <div><span>03</span><p><strong>Report evidence honestly.</strong> Distinguish source-only, locally tested, CI-tested and deployed work. Document unfinished checks.</p></div>
+      </div>
+      <div class="closing-cta"><div><p class="eyebrow">LET'S TALK</p><h2>Have a problem worth solving?</h2><p>I'm open to junior software engineering opportunities and practical projects where I can contribute, learn and take responsibility.</p></div><div class="cta-actions"><a class="button button-primary" href="mailto:ayenitestimony20@gmail.com">Email me ↗</a><a class="button button-secondary" href="https://github.com/ayenitestimony20-debug" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark">AT</span><span>AYENI TESTIMONY</span></a><p>Software engineering portfolio · Nigeria</p><p>© 2026 Ayeni Testimony</p></div></footer>
+</body>
+</html>
