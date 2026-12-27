@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1726">
+  <meta name="description" content="A local API security verification workbench for learning, reproducing and fixing common API authorization flaws.">
+  <title>AegisCheck — API Security Workbench</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AegisCheck home">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span><strong>AegisCheck</strong><small>API security workbench</small></span>
+    </a>
+    <div class="topbar-right">
+      <span class="local-pill"><span aria-hidden="true"></span> Local lab only</span>
+      <button id="logout-button" class="button button-quiet hidden" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section id="login-panel" class="login-layout" aria-labelledby="login-title">
+      <div class="intro-panel">
+        <p class="eyebrow">SECURE DEVELOPMENT · HANDS-ON VERIFICATION</p>
+        <h1>Find the access-control gap.<br><em>Prove the fix.</em></h1>
+        <p class="intro-copy">AegisCheck runs a controlled set of API security checks against its own local demonstration service. Each test shows the vulnerable behaviour, the hardened response and a concrete remediation.</p>
+        <div class="intro-points">
+          <div><span class="point-icon">01</span><span><strong>Reproduce</strong><small>Understand the vulnerable request and response.</small></span></div>
+          <div><span class="point-icon">02</span><span><strong>Verify</strong><small>Compare the same scenario against the secure route.</small></span></div>
+          <div><span class="point-icon">03</span><span><strong>Document</strong><small>Keep evidence and remediation notes in a test run.</small></span></div>
+        </div>
+      </div>
+      <section class="login-card" aria-labelledby="login-title">
+        <p class="eyebrow">DEMONSTRATION ACCESS</p>
+        <h2 id="login-title">Sign in to the lab</h2>
+        <p class="muted">The seeded administrator account can start verification runs.</p>
+        <form id="login-form">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="username" value="admin@example.com" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" value="AdminOnly!2026" required>
+          <button class="button button-primary button-full" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p id="login-error" class="form-error" role="alert" aria-live="polite"></p>
+        </form>
+        <div class="demo-credentials">
+          <span>Local demo credentials</span>
+          <button type="button" class="credential-button" data-account="admin">Administrator</button>
+          <button type="button" class="credential-button" data-account="member">Member</button>
+        </div>
+        <p class="security-note"><strong>Safety boundary:</strong> intentionally vulnerable routes are available only in local lab mode and are not a general-purpose scanner.</p>
+      </section>
+    </section>
+
+    <section id="dashboard" class="hidden" aria-labelledby="dashboard-title">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">VERIFICATION CONSOLE</p>
+          <h1 id="dashboard-title">Security overview</h1>
+          <p id="welcome-copy" class="muted">Review the local API's security controls and saved test evidence.</p>
+        </div>
+        <button id="run-button" class="button button-primary" type="button">Run verification suite <span aria-hidden="true">→</span></button>
+      </div>
+      <div id="run-message" class="run-message" role="status" aria-live="polite"></div>
+
+      <section class="metric-grid" aria-label="Latest verification summary">
+        <article class="metric-card"><span>Checks in latest run</span><strong id="metric-total">—</strong><small>Deterministic API cases</small></article>
+        <article class="metric-card"><span>Passed</span><strong id="metric-passed" class="metric-good">—</strong><small>Vulnerable and secure paths matched expectations</small></article>
+        <article class="metric-card"><span>Needs review</span><strong id="metric-failed" class="metric-risk">—</strong><small>Unexpected or unverified behaviour</small></article>
+        <article class="metric-card"><span>Saved runs</span><strong id="metric-runs">—</strong><small>Recent local evidence</small></article>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel findings-panel">
+          <div class="panel-heading"><div><p class="eyebrow">TEST RESULTS</p><h2>Verification checks</h2></div><span id="latest-run-label" class="subtle-label">No run yet</span></div>
+          <div id="empty-state" class="empty-state"><div class="empty-symbol">✓</div><h3>Ready to verify</h3><p>Run the suite to compare the intentionally vulnerable lab routes with their secure counterparts.</p></div>
+          <div id="results-list" class="results-list" aria-live="polite"></div>
+        </div>
+        <aside class="panel side-panel">
+          <p class="eyebrow">TEST SCOPE</p>
+          <h2>What is covered</h2>
+          <ul class="scope-list">
+            <li><span>API1:2023</span><strong>Broken Object Level Authorization</strong></li>
+            <li><span>API2:2023</span><strong>Broken Authentication</strong></li>
+            <li><span>API3:2023</span><strong>Object Property Authorization</strong></li>
+            <li><span>API5:2023</span><strong>Broken Function Level Authorization</strong></li>
+            <li><span>CWE-89</span><strong>SQL injection / parameterized query</strong></li>
+          </ul>
+          <div class="scope-warning"><strong>Do not aim this at third-party systems.</strong><p>The runner calls only its own in-process ASGI application. It does not crawl, scan or send traffic to external hosts.</p></div>
+          <a class="docs-link" href="/api/openapi.json" target="_blank" rel="noreferrer">Inspect the OpenAPI contract ↗</a>
+        </aside>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="panel-heading"><div><p class="eyebrow">LOCAL RECORD</p><h2>Recent runs</h2></div><span class="subtle-label">Last 20 · current account</span></div>
+        <div id="history-list" class="history-list"><p class="muted">No saved verification runs.</p></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer"><span>AegisCheck · Local security training workbench</span><span>Not a penetration test or compliance certification.</span></footer>
+</body>
+</html>

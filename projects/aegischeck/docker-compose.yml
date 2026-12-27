@@ -1,0 +1,16 @@
+services:
+  aegischeck:
+    build: .
+    environment:
+      APP_ENV: lab
+      LAB_MODE: "true"
+      DATABASE_URL: sqlite:////app/data/aegischeck.db
+      JWT_SECRET: local-docker-demo-secret-change-before-sharing
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - aegischeck-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  aegischeck-data:

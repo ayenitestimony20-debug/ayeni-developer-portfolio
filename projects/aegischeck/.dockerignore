@@ -1,0 +1,14 @@
+# Keep build context small and exclude local developer state.
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+*.db
+*.sqlite3
+tests
+docs
+*.zip
