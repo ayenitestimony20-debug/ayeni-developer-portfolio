@@ -65,22 +65,22 @@
 
       <div class="project-grid">
         <article class="project-card">
-          <div class="card-top"><span class="project-index">02 / INVENTORY SYSTEM</span><span class="project-state state-build">BUILD VERIFICATION PENDING</span></div>
+          <div class="card-top"><span class="project-index">02 / INVENTORY SYSTEM</span><span class="project-state state-build">SOURCE RESTORE · CI IN PROGRESS</span></div>
           <h3>Northstar Ops</h3>
           <p>A multi-warehouse inventory platform with reservations, stock adjustments, warehouse transfers and an append-only movement ledger.</p>
           <div class="mini-tags"><span>NestJS</span><span>React</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span></div>
           <ul class="compact-list"><li>Four-decimal stock arithmetic and database balance constraints.</li><li>Idempotent transactional stock movements and reservation lifecycle.</li><li>Transit-location accounting for inter-warehouse transfers.</li></ul>
-          <div class="card-evidence"><strong>Current evidence</strong><span>Source package prepared; full lockfile install, Prisma, type-check, PostgreSQL integration and Docker gates are pending.</span></div>
+          <div class="card-evidence"><strong>Current evidence</strong><span>The source archive is checksum-verified and hosted restoration is running. Dependency install, Prisma, type-check, PostgreSQL integration and Docker gates are still unverified.</span></div>
           <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-" target="_blank" rel="noopener noreferrer">Project repository ↗</a>
         </article>
 
         <article class="project-card">
-          <div class="card-top"><span class="project-index">03 / OPERATIONS API</span><span class="project-state state-local">LOCAL TESTS · PG PENDING</span></div>
+          <div class="card-top"><span class="project-index">03 / OPERATIONS API</span><span class="project-state state-live">HOSTED PG TESTS PASSED</span></div>
           <h3>Field Service Operations</h3>
           <p>A service workflow API and browser console for work orders, technician dispatch, checklists, parts usage and customer sign-off.</p>
           <div class="mini-tags"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>JavaScript</span></div>
           <ul class="compact-list"><li>Role-based access and technician-level object scoping.</li><li>Conflict-aware dispatch and optimistic work-order versions.</li><li>Argon2id, JWT and audit events; directory privacy regression fixes.</li></ul>
-          <div class="card-evidence"><strong>Current evidence</strong><span>18 local tests pass. One PostgreSQL concurrent-dispatch test is intentionally skipped locally and awaits hosted CI.</span></div>
+          <div class="card-evidence"><strong>Current evidence</strong><span>21 local SQLite tests pass. A hosted PostgreSQL 18 run passed the migration, both concurrency tests and Docker build on the tested dependency-update branch. Main-branch security scans passed. The API is not publicly deployed.</span></div>
           <a class="card-link" href="https://github.com/ayenitestimony20-debug/Field-service-operations-" target="_blank" rel="noopener noreferrer">Project repository ↗</a>
         </article>
       </div>
