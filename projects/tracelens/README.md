@@ -15,9 +15,9 @@ TraceLens is a lightweight, local-first security log investigation workbench for
 
 Requirements: Python 3.11+. No third-party runtime dependency is required.
 
+The complete local source and test bundle is supplied separately with the candidate's application materials; it is not yet committed as source files in this public repository. To reproduce the verification, extract that bundle and run:
+
 ```bash
-unzip TraceLens_Source.zip
-cd tracelens
 python -m unittest discover -s tests -v
 python -m compileall -q tracelens tests
 python -m tracelens scan fixtures/linux_auth.log fixtures/windows_security.jsonl fixtures/nginx_access.log --out reports/demo
@@ -33,7 +33,7 @@ Open `reports/demo/report.html` in a browser. The included fixtures are syntheti
 - The sample generated 7 alerts (5 HIGH, 2 MEDIUM) and 0 parser issues.
 - The standalone `TraceLens.py` CLI smoke test returned the same sample counts.
 
-The hosted CI workflow in this portfolio repository reruns the included tests and sample scan. The workflow result is linked from the main portfolio page once it has passed.
+These results were verified locally. No hosted CI result is claimed for TraceLens at this time; the code archive has not yet been published in this repository.
 
 ## Important boundaries
 
@@ -41,4 +41,4 @@ TraceLens is a learning and portfolio tool, **not** a production SIEM, EDR, live
 
 An alert is a lead for human review, not proof of compromise. Confidence means confidence that the detection pattern matched—not probability that an incident is malicious. A successful scan with zero alerts does not prove an environment is safe. Secret redaction is best-effort; protect original logs and inspect reports before sharing them.
 
-See `TraceLens_Source.zip` for the parser, detectors, report generator, tests and synthetic fixtures.
+The complete parser, detector, report-generator, test and fixture package is available as a separate source archive. It should be attached or shared when requested; do not present this documentation-only GitHub folder as the complete public source repository.
