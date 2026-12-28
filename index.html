@@ -49,7 +49,7 @@
     </section>
 
     <section class="ticker" aria-label="Technologies">
-      <div class="container ticker-inner"><span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>HTML/CSS</span><i></i><span>Node.js</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>PostgreSQL</span><i></i><span>Docker</span><i></i><span>GitHub Actions</span></div>
+      <div class="container ticker-inner"><span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>React</span><i></i><span>NestJS</span><i></i><span>HTML/CSS</span><i></i><span>Node.js</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>PostgreSQL</span><i></i><span>Prisma</span><i></i><span>Docker</span><i></i><span>GitHub Actions</span></div>
     </section>
 
     <section class="section container" id="work">
@@ -84,6 +84,19 @@
           <a class="card-link" href="https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/tree/main/projects/aegischeck" target="_blank" rel="noopener noreferrer">Inspect source ↗</a>
           <a class="card-link" href="https://ayeni-developer-portfolio.onrender.com/projects/aegischeck/AegisCheck_Source_Pack.zip">Download source ZIP ↗</a>
         </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="project-index">04 / INVENTORY PLATFORM</span><span class="project-state state-live">HOSTED CI + SECURITY PASSED</span></div>
+          <h3>Northstar Ops — Inventory & Warehouse Platform</h3>
+          <p>A multi-warehouse operations application for distributors, with a React console and a tenant-scoped API for products, stock, reservations and inter-warehouse transfers.</p>
+          <div class="mini-tags"><span>React</span><span>TypeScript</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Docker</span></div>
+          <ul class="compact-list"><li>Workspace-scoped authentication and role-based access control.</li><li>Atomic stock adjustments, reservations and transit-based transfers with idempotency.</li><li>PostgreSQL constraints and append-only movement ledger for inventory integrity.</li></ul>
+          <div class="card-evidence"><strong>Current evidence</strong><span>Main-branch hosted CI passed Prisma generation/migrations, API and web type checks, unit/API tests, PostgreSQL integration tests, production builds and both Docker images. Security workflow passed npm audit, CodeQL and Gitleaks. Source is public; the application is not deployed.</span></div>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-" target="_blank" rel="noopener noreferrer">Source repository ↗</a>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920687" target="_blank" rel="noopener noreferrer">CI evidence ↗</a>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920693" target="_blank" rel="noopener noreferrer">Security evidence ↗</a>
+          <p class="boundary">Boundary: not publicly deployed, load-tested or independently penetration-tested. A passing dependency audit and static analysis do not prove the application is vulnerability-free.</p>
+        </article>
       </div>
 
       <article class="project-live">
@@ -96,8 +109,8 @@
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow">SKILLS SHOWN IN CODE</p><h2>What the work demonstrates.</h2></div><p class="section-intro">These are engineering areas connected to the projects above—not an unrestricted list of tools or a claim of professional experience in every discipline.</p></div>
         <div class="capability-grid">
-          <article class="capability"><span class="cap-icon">01</span><h3>Full-stack development</h3><p>Responsive interfaces, semantic HTML, CSS, JavaScript, TypeScript, browser workflows, REST APIs and backend integration.</p><small>PROJECTS 01 · 02 · 03</small></article>
-          <article class="capability"><span class="cap-icon">02</span><h3>Backend & data</h3><p>Node.js, Express, FastAPI, SQL, PostgreSQL, migrations, transactions and database constraints.</p><small>PROJECTS 01 · 02 · 03</small></article>
+          <article class="capability"><span class="cap-icon">01</span><h3>Full-stack development</h3><p>Responsive interfaces, semantic HTML, CSS, JavaScript, TypeScript, React, browser workflows, REST APIs and backend integration.</p><small>PROJECTS 01 · 02 · 03 · 04</small></article>
+          <article class="capability"><span class="cap-icon">02</span><h3>Backend & data</h3><p>Node.js, Express, FastAPI, SQL, PostgreSQL, migrations, transactions and database constraints.</p><small>PROJECTS 01 · 02 · 03 · 04</small></article>
           <article class="capability"><span class="cap-icon">03</span><h3>Application security</h3><p>Authentication, role and object-level authorization, Argon2id, JWT, encrypted secrets, HMAC signatures and SSRF-aware outbound requests.</p><small>PROJECTS 01 · 02 · 03 — VERIFICATION DEPTH VARIES</small></article>
           <article class="capability"><span class="cap-icon">04</span><h3>Testing & delivery</h3><p>Unit and integration tests, security regression tests, GitHub Actions, Docker and release verification.</p><small>HOSTED CI FOR PROJECT 01 · LOCAL/CI GATES FOR OTHERS</small></article>
         </div>
