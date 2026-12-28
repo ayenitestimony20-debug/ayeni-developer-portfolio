@@ -47,9 +47,9 @@ Verification reviewed on 28 December 2026. This register distinguishes source av
 ## Northstar Ops — React / NestJS inventory platform
 
 - Repository: https://github.com/ayenitestimony20-debug/northstar-ops-
-- Main-branch CI: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920687
-- Main-branch security: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920693
-- Verified scope: public React/TypeScript frontend and NestJS/Prisma API source; reproducible npm lockfile; Prisma client generation and PostgreSQL 18 migrations; API/web type checks; unit/API tests; PostgreSQL integration tests; production builds; API and web Docker image builds.
+- Main-branch CI: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52288741168
+- Main-branch security: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52288741177
+- Verified scope: public React/TypeScript frontend and NestJS/Prisma API source; reproducible npm lockfile; Prisma client generation and PostgreSQL 18 migrations; API/web type checks; backend unit/API tests; five frontend domain regression tests; PostgreSQL integration tests; production builds; API and web Docker image builds.
 - Security evidence: npm audit passed at the high-severity threshold after patched transitive dependencies were pinned; CodeQL and Gitleaks workflows passed on main.
 - Not claimed: public deployment, load testing, independent penetration testing, formal compliance certification or vulnerability-free status.
 - Functional scope: tenant-scoped authentication and role guards, products/warehouses, stock balances, idempotent adjustments, reservations, transit-based warehouse transfers and append-only stock movement ledger.
