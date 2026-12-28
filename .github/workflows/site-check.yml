@@ -19,3 +19,22 @@ jobs:
           python-version: "3.13"
       - name: Validate semantic HTML and local links
         run: python scripts/check_site.py
+      - name: Run TraceLens unit tests
+        working-directory: projects/tracelens/source
+        run: python -m unittest discover -s tests -v
+      - name: Compile TraceLens sources
+        working-directory: projects/tracelens/source
+        run: python -m compileall -q tracelens tests
+      - name: Verify synthetic log triage output
+        working-directory: projects/tracelens/source
+        run: |
+          python -m tracelens scan fixtures/linux_auth.log fixtures/windows_security.jsonl fixtures/nginx_access.log --out /tmp/tracelens-report
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          summary = json.loads(Path('/tmp/tracelens-report/report.json').read_text())['summary']
+          assert summary['events_parsed'] == 26, summary
+          assert summary['alerts_generated'] == 7, summary
+          assert summary['parse_issues'] == 0, summary
+          print(f"Verified {summary['events_parsed']} events, {summary['alerts_generated']} alerts, {summary['parse_issues']} parser issues.")
+          PY
