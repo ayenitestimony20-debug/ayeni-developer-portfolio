@@ -1,0 +1,8 @@
+{"timestamp":"2026-12-28T09:10:00Z","EventID":4625,"TargetUserName":"svc-backup","IpAddress":"192.0.2.77","WorkstationName":"WS-22","LogonType":"3"}
+{"timestamp":"2026-12-28T09:10:05Z","EventID":4625,"TargetUserName":"svc-backup","IpAddress":"192.0.2.77","WorkstationName":"WS-22","LogonType":"3"}
+{"timestamp":"2026-12-28T09:10:10Z","EventID":4625,"TargetUserName":"svc-backup","IpAddress":"192.0.2.77","WorkstationName":"WS-22","LogonType":"3"}
+{"timestamp":"2026-12-28T09:10:14Z","EventID":4625,"TargetUserName":"svc-backup","IpAddress":"192.0.2.77","WorkstationName":"WS-22","LogonType":"3"}
+{"timestamp":"2026-12-28T09:10:20Z","EventID":4625,"TargetUserName":"svc-backup","IpAddress":"192.0.2.77","WorkstationName":"WS-22","LogonType":"3"}
+{"timestamp":"2026-12-28T09:12:00Z","EventID":4720,"TargetUserName":"temp.vendor","SubjectUserName":"it.admin","IpAddress":"192.0.2.5"}
+{"timestamp":"2026-12-28T09:15:00Z","EventID":4728,"TargetUserName":"temp.vendor","SubjectUserName":"it.admin","GroupName":"Domain Admins","IpAddress":"192.0.2.5"}
+{"timestamp":"2026-12-28T09:16:00Z","EventID":4672,"TargetUserName":"it.admin","SubjectUserName":"it.admin","IpAddress":"192.0.2.5"}
