@@ -1,0 +1,49 @@
+name: TraceLens tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/tracelens/**'
+      - '.github/workflows/tracelens-ci.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'projects/tracelens/**'
+      - '.github/workflows/tracelens-ci.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Unpack source and tests
+        run: |
+          mkdir -p /tmp/tracelens
+          unzip -q projects/tracelens/TraceLens_Source.zip -d /tmp/tracelens
+      - name: Run unit tests
+        working-directory: /tmp/tracelens/tracelens
+        run: python -m unittest discover -s tests -v
+      - name: Compile Python sources
+        working-directory: /tmp/tracelens/tracelens
+        run: python -m compileall -q tracelens tests TraceLens.py
+      - name: Run synthetic end-to-end scan
+        working-directory: /tmp/tracelens/tracelens
+        run: |
+          python -m tracelens scan fixtures/linux_auth.log fixtures/windows_security.jsonl fixtures/nginx_access.log --out /tmp/tracelens-report
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('/tmp/tracelens-report/report.json').read_text())
+          summary = report['summary']
+          assert summary['events'] == 26, summary
+          assert summary['alerts'] == 7, summary
+          assert summary['parse_issues'] == 0, summary
+          print(f"Verified {summary['events']} events, {summary['alerts']} alerts, {summary['parse_issues']} parser issues.")
+          PY
