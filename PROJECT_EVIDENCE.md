@@ -1,6 +1,6 @@
 # Project evidence register
 
-Verification reviewed on 27 December 2026. This register distinguishes source availability, local checks, hosted CI/security checks and deployment.
+Verification reviewed on 28 December 2026. This register distinguishes source availability, local checks, hosted CI/security checks and deployment.
 
 ## Webhook Delivery Console
 
@@ -33,20 +33,25 @@ Verification reviewed on 27 December 2026. This register distinguishes source av
 - Evidence type: live education/examination product workflows.
 - Internal administration source is private. Do not claim public source or security verification not evidenced by the live product.
 
-## Northstar Ops — excluded pending completion
+## Northstar Ops — React / NestJS inventory platform
 
 - Repository: https://github.com/ayenitestimony20-debug/northstar-ops-
-- The public main branch has not been confirmed to contain the full source tree and reproducible lockfile. A previous hosted source-restore run passed dependency installation, Prisma generation/migration, type checks, unit tests, PostgreSQL integration tests, production builds and both Docker builds, but failed during its final push. The subsequent bootstrap workflow is currently failing before source publication.
-- It is excluded from the portfolio and CV until the complete source tree is public on main and fresh main-branch CI/security checks pass.
+- Main-branch CI: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920687
+- Main-branch security: https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920693
+- Verified scope: public React/TypeScript frontend and NestJS/Prisma API source; reproducible npm lockfile; Prisma client generation and PostgreSQL 18 migrations; API/web type checks; unit/API tests; PostgreSQL integration tests; production builds; API and web Docker image builds.
+- Security evidence: npm audit passed at the high-severity threshold after patched transitive dependencies were pinned; CodeQL and Gitleaks workflows passed on main.
+- Not claimed: public deployment, load testing, independent penetration testing, formal compliance certification or vulnerability-free status.
+- Functional scope: tenant-scoped authentication and role guards, products/warehouses, stock balances, idempotent adjustments, reservations, transit-based warehouse transfers and append-only stock movement ledger.
+- Outstanding product work: supplier purchase orders and partial receipts, role-management UI, stocktake workflow, distributed throttling, refresh-session rotation, structured telemetry, backup/restore drill and external security testing.
 
 ## Skills evidence map
 
 | Area | Public/local proof |
 |---|---|
-| Frontend | AegisCheck accessible HTML/CSS/JS dashboard; Field Service browser console; live Cimet Juku product |
-| Backend | Node.js/TypeScript webhook API; Python/FastAPI field-service and AegisCheck APIs |
+| Frontend | Northstar React/TypeScript operations console; AegisCheck accessible HTML/CSS/JS dashboard; Field Service browser console; live Cimet Juku product |
+| Backend | Node.js/TypeScript webhook API; NestJS/Prisma Northstar API; Python/FastAPI field-service and AegisCheck APIs |
 | Data engineering fundamentals | PostgreSQL transactions, migrations, SQLAlchemy, SQL constraints and Redis-backed queues |
 | Application security | JWT, Argon2id, role/object authorization, tenant isolation, HMAC, encrypted secrets, SSRF-aware validation, security test cases |
-| DevOps and CI | Docker and GitHub Actions hosted checks for Webhook/Field Service; AegisCheck has local verification and workflow templates only |
+| DevOps and CI | Docker and GitHub Actions hosted checks for Webhook, Field Service and Northstar; AegisCheck has local verification and workflow templates only |
 
 No professional employment, certification, external penetration-testing engagement, SOC/SIEM operation or production incident response is represented by these projects.
