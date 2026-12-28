@@ -27,6 +27,17 @@ Verification reviewed on 28 December 2026. This register distinguishes source av
 - Not claimed: hosted CI, Docker image build, CodeQL, pip-audit, Gitleaks, deployed service, external DAST, external target scanning or independent pentest.
 - Safety boundary: the lab runner tests only its own in-process ASGI app. Intentionally vulnerable routes are for local lab mode and not production.
 
+## TraceLens — Security Event Triage Lab
+
+- Public source: https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/tree/main/projects/tracelens/source
+- Rulebook: https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/blob/main/projects/tracelens/source/docs/RULEBOOK.md
+- Triage playbook: https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/blob/main/projects/tracelens/source/docs/TRIAGE_PLAYBOOK.md
+- Local verification: `projects/tracelens/source/docs/LOCAL_VERIFICATION.md`
+- Verified scope: Python 3.11+ standard-library tool; supported Linux SSH/sudo, Windows Security JSONL subset and Nginx combined logs; seven transparent rules; time-window correlations; HTML/JSON/CSV reporting; source-line evidence; best-effort secret redaction; safe HTML escaping.
+- Local proof: 27 unit tests; Python compile check; synthetic run parses 26 events, generates 7 alerts (5 HIGH, 2 MEDIUM), 0 parser issues.
+- Not claimed: real incident investigation, enterprise log corpus validation, Wazuh/Splunk/Sentinel experience, production SOC operations, live monitoring, automatic containment, independent security review or production deployment.
+- Safety boundary: the fixtures are synthetic and use documentation-reserved IP ranges. Every detection is a review lead, not a compromise verdict.
+
 ## Cimet Juku
 
 - Public product: https://cimetjuku.org/
@@ -52,6 +63,7 @@ Verification reviewed on 28 December 2026. This register distinguishes source av
 | Backend | Node.js/TypeScript webhook API; NestJS/Prisma Northstar API; Python/FastAPI field-service and AegisCheck APIs |
 | Data engineering fundamentals | PostgreSQL transactions, migrations, SQLAlchemy, SQL constraints and Redis-backed queues |
 | Application security | JWT, Argon2id, role/object authorization, tenant isolation, HMAC, encrypted secrets, SSRF-aware validation, security test cases |
-| DevOps and CI | Docker and GitHub Actions hosted checks for Webhook, Field Service and Northstar; AegisCheck has local verification and workflow templates only |
+| Security analysis | TraceLens synthetic log triage; parser coverage checks, transparent detection rules, source-line evidence and analyst dispositions |
+| DevOps and CI | Docker and GitHub Actions hosted checks for Webhook, Field Service and Northstar; AegisCheck local verification; TraceLens portfolio CI checks |
 
 No professional employment, certification, external penetration-testing engagement, SOC/SIEM operation or production incident response is represented by these projects.
