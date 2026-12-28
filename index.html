@@ -97,6 +97,18 @@
           <a class="card-link" href="https://github.com/ayenitestimony20-debug/northstar-ops-/actions/runs/52277920693" target="_blank" rel="noopener noreferrer">Security evidence ↗</a>
           <p class="boundary">Boundary: not publicly deployed, load-tested or independently penetration-tested. A passing dependency audit and static analysis do not prove the application is vulnerability-free.</p>
         </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="project-index">05 / SOC TRIAGE LAB</span><span class="project-state state-local">PUBLIC SOURCE · 27 LOCAL TESTS</span></div>
+          <h3>TraceLens — Security Event Triage Lab</h3>
+          <p>A lightweight Python workbench for investigating synthetic Linux authentication, Windows Security JSONL and Nginx access logs. It normalizes events, correlates transparent rules and creates evidence-linked reports.</p>
+          <div class="mini-tags"><span>Python</span><span>Log parsing</span><span>Detection rules</span><span>MITRE ATT&amp;CK</span><span>Unit tests</span></div>
+          <ul class="compact-list"><li>Seven rules for authentication patterns, Windows account/group changes and sensitive web-path probing.</li><li>Time-window correlation with severity, pattern-match confidence, source-line evidence and analyst checks.</li><li>HTML, JSON and CSV reports with HTML escaping and best-effort redaction.</li></ul>
+          <div class="card-evidence"><strong>Current evidence</strong><span>27 local unit tests passed. The three synthetic fixtures parsed 26 events, generated 7 alerts (5 HIGH, 2 MEDIUM) and produced 0 parser issues. The portfolio CI workflow is now running the same tests and synthetic sample check.</span></div>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/tree/main/projects/tracelens/source" target="_blank" rel="noopener noreferrer">Inspect public source ↗</a>
+          <a class="card-link" href="https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/tree/main/projects/tracelens/source/docs" target="_blank" rel="noopener noreferrer">Rulebook and triage playbook ↗</a>
+          <p class="boundary">Boundary: synthetic training fixtures only. Not a production SIEM/EDR, live monitor or incident-response service. No real enterprise corpus, live incident, independent security assessment or automated containment is claimed.</p>
+        </article>
       </div>
 
       <article class="project-live">
