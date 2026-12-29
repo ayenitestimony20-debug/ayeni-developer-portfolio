@@ -15,7 +15,7 @@ TraceLens is a lightweight, local-first security log investigation workbench for
 
 Requirements: Python 3.11+. No third-party runtime dependency is required.
 
-The complete local source and test bundle is supplied separately with the candidate's application materials; it is not yet committed as source files in this public repository. To reproduce the verification, extract that bundle and run:
+The complete source, tests, fixtures and documentation are committed under [`projects/tracelens/source/`](source/). From that directory, reproduce the verification with:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -27,11 +27,11 @@ Open `reports/demo/report.html` in a browser. The included fixtures are syntheti
 
 ## Verified local result (28 December 2026)
 
-- 27 unit tests passed.
+- 27 unit tests passed locally.
 - Python compile check passed.
 - End-to-end sample scan parsed 26 events: 12 Linux authentication, 8 Windows Security and 6 Nginx.
 - The sample generated 7 alerts (5 HIGH, 2 MEDIUM) and 0 parser issues.
-- The standalone `TraceLens.py` CLI smoke test returned the same sample counts.
+- The hosted portfolio workflow passed the HTML/link check, all 27 TraceLens tests, source compilation and the synthetic sample-count assertions on 28 December 2026. [Hosted CI run](https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/actions/runs/52290781892).
 
 These results were verified locally. No hosted CI result is claimed for TraceLens at this time; the code archive has not yet been published in this repository.
 
@@ -41,4 +41,4 @@ TraceLens is a learning and portfolio tool, **not** a production SIEM, EDR, live
 
 An alert is a lead for human review, not proof of compromise. Confidence means confidence that the detection pattern matched—not probability that an incident is malicious. A successful scan with zero alerts does not prove an environment is safe. Secret redaction is best-effort; protect original logs and inspect reports before sharing them.
 
-The complete parser, detector, report-generator, test and fixture package is available as a separate source archive. It should be attached or shared when requested; do not present this documentation-only GitHub folder as the complete public source repository.
+The parser, detector, report generator, tests, fixtures and documentation are available directly in this public repository under [`source/`](source/).
