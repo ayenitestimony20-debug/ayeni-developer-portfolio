@@ -35,6 +35,7 @@ Verification reviewed on 28 December 2026. This register distinguishes source av
 - Local verification: `projects/tracelens/source/docs/LOCAL_VERIFICATION.md`
 - Verified scope: Python 3.11+ standard-library tool; supported Linux SSH/sudo, Windows Security JSONL subset and Nginx combined logs; seven transparent rules; time-window correlations; HTML/JSON/CSV reporting; source-line evidence; best-effort secret redaction; safe HTML escaping.
 - Local proof: 27 unit tests; Python compile check; synthetic run parses 26 events, generates 7 alerts (5 HIGH, 2 MEDIUM), 0 parser issues.
+- Hosted CI: portfolio workflow passed HTML/link validation, all 27 TraceLens unit tests, source compilation and synthetic output assertions on 28 December 2026: https://github.com/ayenitestimony20-debug/ayeni-developer-portfolio/actions/runs/52290781892.
 - Not claimed: real incident investigation, enterprise log corpus validation, Wazuh/Splunk/Sentinel experience, production SOC operations, live monitoring, automatic containment, independent security review or production deployment.
 - Safety boundary: the fixtures are synthetic and use documentation-reserved IP ranges. Every detection is a review lead, not a compromise verdict.
 
