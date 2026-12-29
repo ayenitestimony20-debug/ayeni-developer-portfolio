@@ -5,9 +5,9 @@ Verification reviewed on 28 December 2026. This register distinguishes source av
 ## Webhook Delivery Console
 
 - Source: https://github.com/ayenitestimony20-debug/webhook-delivery-console
-- Hosted CI: https://github.com/ayenitestimony20-debug/webhook-delivery-console/actions/runs/51867559366
-- Main-branch security: https://github.com/ayenitestimony20-debug/webhook-delivery-console/actions/runs/51867709821
-- Verified scope: PostgreSQL/Redis integration, idempotent event ingestion, transactional outbox, retry worker, HMAC signing, encrypted destination secrets, SSRF-aware destination checks, Docker build, CodeQL, dependency audit and Gitleaks.
+- Main-branch CI (29 Dec 2026): https://github.com/ayenitestimony20-debug/webhook-delivery-console/actions/runs/52517861480
+- Main-branch security (29 Dec 2026): https://github.com/ayenitestimony20-debug/webhook-delivery-console/actions/runs/52517861520
+- Verified scope: unit tests, PostgreSQL/Redis integration, TypeScript checks, production build, dashboard syntax, Docker build, CodeQL, high-severity npm audit and Gitleaks. CI generates ephemeral test credentials; the narrow Gitleaks allowlist covers one deterministic, non-production test key in historical workflow revisions.
 - Not claimed: external deployment, load test, independent penetration test or compliance certification.
 
 ## Field Service Operations
